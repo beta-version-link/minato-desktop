@@ -6,8 +6,8 @@ MINATO は、よく使うリンクをフォルダとタグで整理して、す�
 
 ## ダウンロード
 
-- [最新版をダウンロードする（Minato-arm64.dmg）](https://github.com/NaoyaSawada/minato-desktop/releases/latest/download/Minato-arm64.dmg)
-- 過去の版は [Releases](https://github.com/NaoyaSawada/minato-desktop/releases) にあります。
+- [最新版をダウンロードする（Minato-arm64.dmg）](https://github.com/beta-version-link/minato-desktop/releases/latest/download/Minato-arm64.dmg)
+- 過去の版は [Releases](https://github.com/beta-version-link/minato-desktop/releases) にあります。
 
 対応しているのは Apple シリコン（M1 以降）の Mac だけです。Intel の Mac と Windows には、まだ対応していません。
 
